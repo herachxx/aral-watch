@@ -6,7 +6,7 @@ We went to Astana with a question about the Aral Sea. Could a 10 cm cube carried
 
 We built the physical prototype. Weather grounded the planned flight, so the final moved to ground demonstrations. One of the most interesting problems fit right on the workbench. When a photo takes dozens of packets to send, how do you stop it from holding up every sensor reading behind it?
 
-[Read the illustrated project book](docs/ARAL-WATCH-Technical.pdf) · [See the team award](assets/award.jpg) · [Explore the 59 judging criteria](review/README.md)
+[See the team award](assets/award.jpg) · [Explore the 59 judging criteria](review/README.md)
 
 <p>
 <img src="assets/enclosure.png" width="49%" alt="Team AXIS CAD rendering of the vented enclosure with GPS antenna and gas sensor">
