@@ -1,7 +1,6 @@
 # ARAL WATCH
 
-**Team AXIS · 2nd place, Alem CubeSat Challenge · World Space Olympiad 2026**  
-Alem Tech Fest, Astana, Kazakhstan · February 2026
+**Team AXIS - 2nd place, Alem CubeSat Challenge | World Space Olympiad 2026**  
 
 We went to Astana with a question about the Aral Sea. Could a 10 cm cube carried by a drone measure how the air changes with height over the dried lakebed?
 
